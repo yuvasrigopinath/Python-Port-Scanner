@@ -7,6 +7,7 @@ This project is a Python-based TCP Port Scanner developed as part of the CODTECH
 It scans a specified IP address and identifies open TCP ports within a user-defined port range.
 
  Features
+
 - Accepts a target IPv4 address.
 - Allows users to specify a port range.
 - Detects open TCP ports.
@@ -15,6 +16,7 @@ It scans a specified IP address and identifies open TCP ports within a user-defi
 - Displays scan summary and completion time.
 
 Technologies Used
+
 - Python 3
 - Socket Module
 - IP Address Module
@@ -36,6 +38,7 @@ python port_scanner.py
 6. Enter the starting and ending port numbers.
 
 Example
+
 Target IP: 127.0.0.1
 
 Starting Port: 1
@@ -43,11 +46,13 @@ Starting Port: 1
 Ending Port: 100
 
 Disclaimer
+
 This tool is developed for educational and cybersecurity learning purposes.
 
 Scan only systems and networks for which you have explicit authorization.
 
 Author
+
 G Yuvasri 
 CODTECH Cybersecurity Intern
 
