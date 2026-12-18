@@ -51,10 +51,6 @@ This tool is developed for educational and cybersecurity learning purposes.
 
 Scan only systems and networks for which you have explicit authorization.
 
-Author
-
-G Yuvasri 
-CODTECH Cybersecurity Intern
 
 Internship Details
 
