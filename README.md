@@ -1,12 +1,12 @@
 
-# Python Port Scanner
+Python Port Scanner
 
-## Project Overview
+Project Overview
 This project is a Python-based TCP Port Scanner developed as part of the CODTECH Cybersecurity Internship.
 
 It scans a specified IP address and identifies open TCP ports within a user-defined port range.
 
-## Features
+ Features
 - Accepts a target IPv4 address.
 - Allows users to specify a port range.
 - Detects open TCP ports.
@@ -14,14 +14,14 @@ It scans a specified IP address and identifies open TCP ports within a user-defi
 - Validates IP addresses and port ranges.
 - Displays scan summary and completion time.
 
-## Technologies Used
+Technologies Used
 - Python 3
 - Socket Module
 - IP Address Module
 - DateTime Module
 - Visual Studio Code
 
-## How to Run
+How to Run
 
 1. Install Python 3.
 2. Download or clone this repository.
@@ -35,18 +35,26 @@ python port_scanner.py
 5. Enter the target IP address.
 6. Enter the starting and ending port numbers.
 
-## Example
+Example
 Target IP: 127.0.0.1
 
 Starting Port: 1
 
 Ending Port: 100
 
-## Disclaimer
+Disclaimer
 This tool is developed for educational and cybersecurity learning purposes.
 
 Scan only systems and networks for which you have explicit authorization.
 
-## Author
+Author
 G Yuvasri 
 CODTECH Cybersecurity Intern
+
+Internship Details
+
+- Organization: CODTECH
+- Intern Name: G Yuvasri
+- Intern ID: CIS897
+- Internship Duration: 4 Weeks
+- Project Title: Python Port Scanner
